@@ -1,0 +1,33 @@
+components:
+-   name: crab
+    type: SkyModel
+    spectral:
+        type: PowerLawSpectralModel
+        parameters:
+        -   name: index
+            value: 2.171178052173892
+            error: 0.28499163239128517
+        -   name: amplitude
+            value: 6.546671230768895e-11
+            unit: TeV-1 s-1 cm-2
+            error: 7.149932330503613e-11
+        -   name: reference
+            value: 1.0
+            unit: TeV
+    spatial:
+        type: PointSpatialModel
+        frame: icrs
+        parameters:
+        -   name: lon_0
+            value: 83.68048119555857
+            unit: deg
+            error: 0.014625017288159644
+        -   name: lat_0
+            value: 22.033990707178205
+            unit: deg
+            error: 0.013596668941565112
+covariance: crab_models_covariance.dat
+metadata:
+    creator: Gammapy 2.0
+    date: '2025-11-03T19:55:32.988356'
+    origin: null

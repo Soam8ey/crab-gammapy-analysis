@@ -1,0 +1,646 @@
+components:
+-   name: isotropic_P8R3_CLEAN_V3_PSF2_v1
+    type: SkyModel
+    apply_irf:
+        psf: false
+        exposure: true
+        edisp: false
+    datasets_names:
+    - P8R3_CLEAN_V3_PSF2_v1
+    spectral:
+        type: CompoundSpectralModel
+        model1:
+            type: TemplateSpectralModel
+            parameters: []
+            energy:
+                data:
+                - 33.6803
+                - 42.4506
+                - 53.5047
+                - 67.4374
+                - 84.9981
+                - 107.132
+                - 135.029
+                - 170.19
+                - 214.508
+                - 270.365
+                - 340.769
+                - 429.505
+                - 541.348
+                - 682.315
+                - 859.99
+                - 1083.93
+                - 1366.19
+                - 1721.94
+                - 2170.34
+                - 2735.49
+                - 3447.81
+                - 4345.62
+                - 5477.23
+                - 6903.5
+                - 8701.17
+                - 10967.0
+                - 13822.7
+                - 17422.2
+                - 21958.9
+                - 27677.0
+                - 34884.1
+                - 43968.0
+                - 55417.2
+                - 69847.9
+                - 88036.3
+                - 110961.0
+                - 139855.0
+                - 176273.0
+                - 222175.0
+                - 280029.0
+                - 352949.0
+                - 444857.0
+                - 560698.0
+                - 706704.0
+                - 890729.0
+                - 1000000.0
+                - 2000000.0
+                - 3000000.0
+                unit: MeV
+            values:
+                data:
+                - 2.15677e-06
+                - 1.0135e-06
+                - 4.71455e-07
+                - 2.35847e-07
+                - 1.15989e-07
+                - 8.31056e-08
+                - 6.10217e-08
+                - 3.68025e-08
+                - 2.27904e-08
+                - 1.37095e-08
+                - 8.2651e-09
+                - 4.89913e-09
+                - 2.87556e-09
+                - 1.62589e-09
+                - 9.2488e-10
+                - 5.2531e-10
+                - 2.96292e-10
+                - 1.6542e-10
+                - 9.52936e-11
+                - 5.50462e-11
+                - 3.30889e-11
+                - 1.98562e-11
+                - 1.2068e-11
+                - 7.35696e-12
+                - 4.29351e-12
+                - 2.52556e-12
+                - 1.47493e-12
+                - 8.64245e-13
+                - 4.99624e-13
+                - 2.90476e-13
+                - 1.64485e-13
+                - 9.00506e-14
+                - 5.02812e-14
+                - 2.56173e-14
+                - 1.33733e-14
+                - 6.64122e-15
+                - 3.24436e-15
+                - 1.62272e-15
+                - 7.01501e-16
+                - 2.91263e-16
+                - 1.2196e-16
+                - 5.09769e-17
+                - 2.13154e-17
+                - 8.91211e-18
+                - 3.72626e-18
+                - 2.409450487333704e-18
+                - 1.7687144004997492e-19
+                - 3.8384684334574825e-20
+                unit: 1 / (MeV s cm2)
+        model2:
+            type: PowerLawNormSpectralModel
+            parameters:
+            -   name: tilt
+                value: 0.0
+            -   name: norm
+                value: 1.0
+            -   name: reference
+                value: 1.0
+                unit: TeV
+        operator: mul
+    spatial:
+        type: ConstantSpatialModel
+        parameters: []
+-   name: 4FGL J0519.7+1939
+    type: SkyModel
+    spectral:
+        type: PowerLawSpectralModel
+        parameters:
+        -   name: index
+            value: 2.072892189025879
+            error: 0.15342606604099274
+            frozen: true
+        -   name: amplitude
+            value: 9.410959560468904e-15
+            unit: MeV-1 s-1 cm-2
+            error: 1.9590133534867727e-15
+            frozen: true
+        -   name: reference
+            value: 4673.6162109375
+            unit: MeV
+    spatial:
+        type: PointSpatialModel
+        frame: icrs
+        parameters:
+        -   name: lon_0
+            value: 79.9457015991211
+            unit: deg
+            error: 0.017961025439605663
+            frozen: true
+        -   name: lat_0
+            value: 19.664600372314453
+            unit: deg
+            error: 0.020631219342357787
+            frozen: true
+-   name: 4FGL J0521.7+2112
+    type: SkyModel
+    spectral:
+        type: LogParabolaSpectralModel
+        parameters:
+        -   name: amplitude
+            value: 4.68445594814515e-12
+            unit: MeV-1 s-1 cm-2
+            error: 7.661982214055701e-14
+            frozen: true
+        -   name: reference
+            value: 1565.2386474609375
+            unit: MeV
+        -   name: alpha
+            value: 1.86892569065094
+            error: 0.017079798504710197
+            frozen: true
+        -   name: beta
+            value: 0.04367947205901146
+            error: 0.006610038224607706
+            frozen: true
+    spatial:
+        type: PointSpatialModel
+        frame: icrs
+        parameters:
+        -   name: lon_0
+            value: 80.44450378417969
+            unit: deg
+            error: 0.0037688055560489452
+            frozen: true
+        -   name: lat_0
+            value: 21.21310043334961
+            unit: deg
+            error: 0.0035542891990058075
+            frozen: true
+-   name: 4FGL J0526.3+2246
+    type: SkyModel
+    spectral:
+        type: PowerLawSpectralModel
+        parameters:
+        -   name: index
+            value: 2.1854631900787354
+            error: 0.14583230018615723
+        -   name: amplitude
+            value: 1.583712748074416e-14
+            unit: MeV-1 s-1 cm-2
+            error: 2.6763691564064655e-15
+        -   name: reference
+            value: 4184.775390625
+            unit: MeV
+    spatial:
+        type: PointSpatialModel
+        frame: icrs
+        parameters:
+        -   name: lon_0
+            value: 81.5907974243164
+            unit: deg
+            error: 0.016394496492143872
+        -   name: lat_0
+            value: 22.777799606323242
+            unit: deg
+            error: 0.0194873090902705
+-   name: 4FGL J0528.3+1817
+    type: SkyModel
+    spectral:
+        type: LogParabolaSpectralModel
+        parameters:
+        -   name: amplitude
+            value: 3.0257789292365738e-15
+            unit: MeV-1 s-1 cm-2
+            error: 6.92940978187594e-16
+            frozen: true
+        -   name: reference
+            value: 10621.421875
+            unit: MeV
+        -   name: alpha
+            value: 1.543066143989563
+            error: 0.1863270103931427
+            frozen: true
+        -   name: beta
+            value: 0.19835679233074188
+            error: 0.09966538101434708
+            frozen: true
+    spatial:
+        type: PointSpatialModel
+        frame: icrs
+        parameters:
+        -   name: lon_0
+            value: 82.09459686279297
+            unit: deg
+            error: 0.015920623536033265
+            frozen: true
+        -   name: lat_0
+            value: 18.294300079345703
+            unit: deg
+            error: 0.018425108017840572
+            frozen: true
+-   name: 4FGL J0534.5+2201i
+    type: SkyModel
+    spectral:
+        type: LogParabolaSpectralModel
+        parameters:
+        -   name: amplitude
+            value: 5.499999869602867e-13
+            unit: MeV-1 s-1 cm-2
+        -   name: reference
+            value: 10000.0
+            unit: MeV
+        -   name: alpha
+            value: 1.75
+            error: 1.0
+        -   name: beta
+            value: 0.07999999821186066
+            error: 1.0
+    spatial:
+        type: GaussianSpatialModel
+        frame: icrs
+        parameters:
+        -   name: lon_0
+            value: 83.63300323486328
+            unit: deg
+        -   name: lat_0
+            value: 22.020000457763672
+            unit: deg
+        -   name: sigma
+            value: 0.029999999329447746
+            unit: deg
+        -   name: e
+            value: 0.0
+        -   name: phi
+            value: 0.0
+            unit: deg
+-   name: 4FGL J0534.5+2201s
+    type: SkyModel
+    spectral:
+        type: LogParabolaSpectralModel
+        parameters:
+        -   name: amplitude
+            value: 1.1714278969066072e-07
+            unit: MeV-1 s-1 cm-2
+            error: 9.954365332021098e-09
+        -   name: reference
+            value: 54.042686462402344
+            unit: MeV
+        -   name: alpha
+            value: 3.247403621673584
+            error: 0.17355817556381226
+        -   name: beta
+            value: 0.5500655770301819
+            error: 0.20352941751480103
+    spatial:
+        type: PointSpatialModel
+        frame: icrs
+        parameters:
+        -   name: lon_0
+            value: 83.63310241699219
+            unit: deg
+        -   name: lat_0
+            value: 22.019899368286133
+            unit: deg
+-   name: 4FGL J0534.5+2200
+    type: SkyModel
+    spectral:
+        type: SuperExpCutoffPowerLaw4FGLDR3SpectralModel
+        parameters:
+        -   name: amplitude
+            value: 1.104773494908784e-10
+            unit: MeV-1 s-1 cm-2
+            error: 6.993415178555007e-13
+        -   name: reference
+            value: 1343.30615234375
+            unit: MeV
+        -   name: expfactor
+            value: 0.2336660474538803
+            error: 0.018761487677693367
+        -   name: index_1
+            value: 2.274275302886963
+            error: 0.00813788827508688
+        -   name: index_2
+            value: 0.5219072103500366
+            error: 0.09457197785377502
+    spatial:
+        type: PointSpatialModel
+        frame: icrs
+        parameters:
+        -   name: lon_0
+            value: 83.63670349121094
+            unit: deg
+            error: 0.003172822493812572
+        -   name: lat_0
+            value: 22.01490020751953
+            unit: deg
+            error: 0.002982334643684531
+-   name: 4FGL J0536.2+1733
+    type: SkyModel
+    spectral:
+        type: LogParabolaSpectralModel
+        parameters:
+        -   name: amplitude
+            value: 1.0046630004702586e-13
+            unit: MeV-1 s-1 cm-2
+            error: 1.1623774689897403e-14
+            frozen: true
+        -   name: reference
+            value: 2607.962158203125
+            unit: MeV
+        -   name: alpha
+            value: 1.8977410793304443
+            error: 0.12566141784191132
+            frozen: true
+        -   name: beta
+            value: 0.16849885880947113
+            error: 0.06990629434585571
+            frozen: true
+    spatial:
+        type: PointSpatialModel
+        frame: icrs
+        parameters:
+        -   name: lon_0
+            value: 84.0718994140625
+            unit: deg
+            error: 0.018210873402464006
+            frozen: true
+        -   name: lat_0
+            value: 17.55340003967285
+            unit: deg
+            error: 0.018670230991033716
+            frozen: true
+-   name: 4FGL J0544.4+2238
+    type: SkyModel
+    spectral:
+        type: PowerLawSpectralModel
+        parameters:
+        -   name: index
+            value: 3.3297998905181885
+            error: 0.17114387452602386
+        -   name: amplitude
+            value: 1.405869257814496e-11
+            unit: MeV-1 s-1 cm-2
+            error: 2.0460848727116288e-12
+        -   name: reference
+            value: 379.6418762207031
+            unit: MeV
+    spatial:
+        type: PointSpatialModel
+        frame: icrs
+        parameters:
+        -   name: lon_0
+            value: 86.10929870605469
+            unit: deg
+            error: 0.049887168273674364
+        -   name: lat_0
+            value: 22.641799926757812
+            unit: deg
+            error: 0.06585648475377125
+-   name: 4FGL J0550.9+2552c
+    type: SkyModel
+    spectral:
+        type: LogParabolaSpectralModel
+        parameters:
+        -   name: amplitude
+            value: 5.589340839121104e-13
+            unit: MeV-1 s-1 cm-2
+            error: 9.802712298574018e-14
+            frozen: true
+        -   name: reference
+            value: 1203.071044921875
+            unit: MeV
+        -   name: alpha
+            value: 2.4584879875183105
+            error: 0.22685399651527405
+            frozen: true
+        -   name: beta
+            value: 0.2640831768512726
+            error: 0.1367092728614807
+            frozen: true
+    spatial:
+        type: PointSpatialModel
+        frame: icrs
+        parameters:
+        -   name: lon_0
+            value: 87.74569702148438
+            unit: deg
+            error: 0.057981398224734006
+            frozen: true
+        -   name: lat_0
+            value: 25.871000289916992
+            unit: deg
+            error: 0.06585648475377125
+            frozen: true
+-   name: 4FGL J0552.0+2656c
+    type: SkyModel
+    spectral:
+        type: LogParabolaSpectralModel
+        parameters:
+        -   name: amplitude
+            value: 1.0592244312560006e-12
+            unit: MeV-1 s-1 cm-2
+            error: 1.5959357045538386e-13
+            frozen: true
+        -   name: reference
+            value: 1041.6588134765625
+            unit: MeV
+        -   name: alpha
+            value: 2.793285608291626
+            error: 0.1780232936143875
+            frozen: true
+        -   name: beta
+            value: 0.3479466140270233
+            error: 0.1597546488046646
+            frozen: true
+    spatial:
+        type: PointSpatialModel
+        frame: icrs
+        parameters:
+        -   name: lon_0
+            value: 88.00990295410156
+            unit: deg
+            error: 0.07909273168129217
+            frozen: true
+        -   name: lat_0
+            value: 26.933399200439453
+            unit: deg
+            error: 0.07570227044673611
+            frozen: true
+-   name: isotropic_P8R3_CLEAN_V3_PSF3_v1
+    type: SkyModel
+    apply_irf:
+        psf: false
+        exposure: true
+        edisp: false
+    datasets_names:
+    - P8R3_CLEAN_V3_PSF3_v1
+    spectral:
+        type: CompoundSpectralModel
+        model1:
+            type: TemplateSpectralModel
+            parameters: []
+            energy:
+                data:
+                - 33.6803
+                - 42.4506
+                - 53.5047
+                - 67.4374
+                - 84.9981
+                - 107.132
+                - 135.029
+                - 170.19
+                - 214.508
+                - 270.365
+                - 340.769
+                - 429.505
+                - 541.348
+                - 682.315
+                - 859.99
+                - 1083.93
+                - 1366.19
+                - 1721.94
+                - 2170.34
+                - 2735.49
+                - 3447.81
+                - 4345.62
+                - 5477.23
+                - 6903.5
+                - 8701.17
+                - 10967.0
+                - 13822.7
+                - 17422.2
+                - 21958.9
+                - 27677.0
+                - 34884.1
+                - 43968.0
+                - 55417.2
+                - 69847.9
+                - 88036.3
+                - 110961.0
+                - 139855.0
+                - 176273.0
+                - 222175.0
+                - 280029.0
+                - 352949.0
+                - 444857.0
+                - 560698.0
+                - 706704.0
+                - 890729.0
+                - 1000000.0
+                - 2000000.0
+                - 3000000.0
+                unit: MeV
+            values:
+                data:
+                - 1.39997e-06
+                - 7.01495e-07
+                - 3.46565e-07
+                - 1.89023e-07
+                - 1.06036e-07
+                - 7.26437e-08
+                - 5.06076e-08
+                - 3.12229e-08
+                - 1.96043e-08
+                - 1.18699e-08
+                - 7.2424e-09
+                - 4.46993e-09
+                - 2.69232e-09
+                - 1.521e-09
+                - 8.73189e-10
+                - 5.06978e-10
+                - 2.81659e-10
+                - 1.49137e-10
+                - 8.91268e-11
+                - 5.58262e-11
+                - 3.24588e-11
+                - 1.87459e-11
+                - 1.14044e-11
+                - 6.88788e-12
+                - 4.1537e-12
+                - 2.49965e-12
+                - 1.45115e-12
+                - 8.51077e-13
+                - 4.87358e-13
+                - 2.80238e-13
+                - 1.59975e-13
+                - 9.01856e-14
+                - 5.22341e-14
+                - 2.55717e-14
+                - 1.28525e-14
+                - 6.70832e-15
+                - 3.53999e-15
+                - 1.90714e-15
+                - 8.76368e-16
+                - 3.8487e-16
+                - 1.70607e-16
+                - 7.54815e-17
+                - 3.34086e-17
+                - 1.47856e-17
+                - 6.54377e-18
+                - 4.353326110573831e-18
+                - 3.7890371415980283e-19
+                - 9.084428354626931e-20
+                unit: 1 / (MeV s cm2)
+        model2:
+            type: PowerLawNormSpectralModel
+            parameters:
+            -   name: tilt
+                value: 0.0
+            -   name: norm
+                value: 1.0
+            -   name: reference
+                value: 1.0
+                unit: TeV
+        operator: mul
+    spatial:
+        type: ConstantSpatialModel
+        parameters: []
+-   name: gal_diffuse
+    type: SkyModel
+    spectral:
+        type: PowerLawNormSpectralModel
+        parameters:
+        -   name: tilt
+            value: 0.0
+        -   name: norm
+            value: 1.0
+            frozen: true
+        -   name: reference
+            value: 1.0
+            unit: TeV
+    spatial:
+        type: TemplateSpatialModel
+        frame: galactic
+        parameters:
+        -   name: lon_0
+            value: 0.0
+            unit: deg
+        -   name: lat_0
+            value: 0.0
+            unit: deg
+        filename: /home/soamm8ey/miniforge3/envs/fermipy/share/fermitools/refdata/fermi/galdiffuse/gll_iem_v07.fits
+        normalize: false
+        unit: 1 / (MeV s sr cm2)
+covariance: models2_covariance.dat
+metadata:
+    creator: Gammapy 2.0
+    date: '2026-01-07T07:52:11.264395'
+    origin: null
